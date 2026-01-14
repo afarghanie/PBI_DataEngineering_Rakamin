@@ -72,28 +72,21 @@ Basic validation queries are included to verify:
 ---
 
 ## Project Structure
-```
-
+```md
 data-warehouse-etl-project/
-│
 ├── README.md
 ├── diagrams/
 │   └── dwh_star_schema.png
-│
 ├── sql/
 │   ├── create_tables.sql
 │   ├── stored_procedures.sql
 │   └── validation_queries.sql
-│
 ├── talend/
 │   ├── ETL_DimCustomer.png
 │   ├── ETL_DimAccount.png
 │   └── ETL_FactTransaction.png
-│
 └── docs/
-└── project_overview.pdf
-
-```
+    └── project_overview.pdf
 
 ---
 
@@ -115,7 +108,7 @@ data-warehouse-etl-project/
 ---
 
 ## Author
-**Alavie Iftikar Farghanie**  
+Alavie Iftikar Farghanie**  
 Data Engineering Enthusiast
 ```
 
